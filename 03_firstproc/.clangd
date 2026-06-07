@@ -1,0 +1,18 @@
+CompileFlags:
+  Remove:
+    - -mpreferred-stack-boundary=*
+    - -mindirect-branch=*
+    - -mindirect-branch-register
+    - -mfunction-return=*
+    - -fmin-function-alignment=*
+    - -fconserve-stack
+    - -fno-allow-store-data-races
+    - -fno-strict-overflow
+    - -fpatchable-function-entry=*
+    - -mrecord-mcount
+    - -mabi=*
+    - -falign-functions=*
+    - -falign-jumps=*
+    - -falign-loops=*
+    - -fzero-init-padding-bits=*
+    - -fdiagnostics-show-context=*
